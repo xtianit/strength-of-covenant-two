@@ -366,7 +366,7 @@ const SundaySchoolApp = () => {
             title: "The Presentation",
             content:
                 "Most times covenants are represented with certain substance as a physical proof or reminder of its existence. For instance, the rainbow at Noah’s time (Genesis 9:13–17). Jacob also set a stone to represent his covenant with God (Genesis 28:22).",
-            scriptures: ["Genesis 9:13–17", "Genesis 28:22"],
+            scriptures: ["Genesis 9:13-17", "Genesis 28:22"],
             subPoints: [],
         },
     ],
